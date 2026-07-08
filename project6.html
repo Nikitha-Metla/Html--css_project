@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project 6 - Travel Guide</title>
+</head>
+<body>
+
+  <header>
+    <h1>Travel Guide</h1>
+    <nav>
+      <a href="#places">Places</a> |
+      <a href="#food">Food</a> |
+      <a href="#map">Map</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <section id="places">
+      <h2>Top Places to Visit in Hyderabad</h2>
+      <article>
+        <h3>Charminar</h3>
+        <p>One of Hyderabad’s most iconic monuments and a major tourist attraction.</p>
+      </article>
+
+      <article>
+        <h3>Golconda Fort</h3>
+        <p>A historic fort known for its architecture and panoramic city views.</p>
+      </article>
+
+      <article>
+        <h3>Hussain Sagar</h3>
+        <p>A famous lake with a giant Buddha statue in the middle.</p>
+      </article>
+    </section>
+
+    <section id="food">
+      <h2>Famous Foods</h2>
+      <ul>
+        <li>Hyderabadi Biryani</li>
+        <li>Haleem</li>
+        <li>Double Ka Meetha</li>
+      </ul>
+    </section>
+
+    <section id="map">
+      <h2>Location Map</h2>
+      <iframe
+        src="https://www.google.com/maps?q=Hyderabad&output=embed"
+        width="600"
+        height="350"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </section>
+
+    <section id="contact">
+      <h2>Travel Enquiry Form</h2>
+      <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="place">Place Interested:</label><br>
+        <input type="text" id="place" name="place"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>© 2026 Travel Guide</p>
+  </footer>
+
+  <p><a href="index.html">← Back to Home</a></p>
+
+</body>
+</html>
